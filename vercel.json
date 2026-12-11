@@ -3,23 +3,11 @@
   "services": {
     "backend": {
       "root": "rural2pharma/backend",
-      "framework": "express",
-      "bindings": [
-        {
-          "type": "service",
-          "service": "ml-service",
-          "format": "url",
-          "env": "SKIN_ML_SERVICE_URL"
-        }
-      ]
+      "framework": "express"
     },
     "frontend": {
       "root": "rural2pharma/frontend",
       "framework": "vite"
-    },
-    "ml-service": {
-      "root": "rural2pharma/ml-service",
-      "framework": "fastapi"
     }
   },
   "rewrites": [
