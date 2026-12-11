@@ -1,0 +1,18 @@
+node_modules/
+.env
+dist/
+uploads/*
+!uploads/.gitkeep
+*.log
+# Python ML service
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment files
+.env.*
+!.env.example
+
+# Build/cache
+build/
